@@ -11,10 +11,12 @@
 
 ## Hey 👋, I'm Cavoixanh. Nice to see you
 
+
 <p align="center">
-  <img width="54%" src="https://github-readme-stats.vercel.app/api?username=khaluc&show_icons=true&hide_title=true&theme=default&rank_icon=github&title_color=0284c7&icon_color=0ea5e9&text_color=46799b&border_radius=8"/>
-  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=khaluc&layout=compact&theme=default&title_color=0284c7&text_color=46799b&border_radius=8"/>
+  <img width="54%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=khaluc&theme=github" />
+  <img width="40%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=khaluc&theme=github" />
 </p>
+
 
 ## Why "Cavoixanh"?
 
