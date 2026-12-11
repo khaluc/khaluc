@@ -12,10 +12,14 @@
 ## Hey 👋, I'm Cavoixanh. Nice to see you
 
 
+
 <p align="center">
-  <img width="54%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=khaluc&theme=github" />
-  <img width="40%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=khaluc&theme=github" />
+  <a href="https://github.com/khaluc">
+    <img src="./assets/github-stats.svg" alt="Cavoixanh's GitHub stats" height="165" />
+  </a>
+  <img src="https://ghfind.com/api/card/mini/khaluc?theme=light" alt="Cavoixanh's GHFind profile" height="165" />
 </p>
+
 
 
 ## Why "Cavoixanh"?
