@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="./assets/cavoixanh-banner.png" width="100%" alt="Cavoixanh Banner"/>
+  <img src="./cavoixanh-banner.png" width="100%" alt="Cavoixanh Banner"/>
 </p>
 
 <p align="center">
