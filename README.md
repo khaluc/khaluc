@@ -46,7 +46,7 @@ ideas, and building intelligent systems that create real-world impact.
 
 ## Selected Projects
 
-- [**AquaPulse**](https://github.com/khaluc/AquaPulse) —
+- **AquaPulse** —
   AI-powered aquatic ecosystem health monitoring.
 - **ViBioMIR** — Biomedical information retrieval,
   hybrid search, and neural ranking.
